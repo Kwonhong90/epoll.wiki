@@ -6,6 +6,7 @@ Github addr : https://github.com/Kwonhong90/epoll/
 
 전체 프로그램의 동작 시나리오
 ![]( https://github.com/Kwonhong90/epoll/server&client.png)
+![](server&client.png)
 
 서버는 클라이언트가 20개가 되기 전까지는 아무일도 하지 않는다.
 클라이언트는 서버가 @를 주기 전 까지는 아무 일도 하지 않고 대기한다.
