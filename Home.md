@@ -6,7 +6,7 @@ Github addr : https://github.com/Kwonhong90/epoll
 
 전체 프로그램의 시나리오
 
-![](/epoll/img1.png)
+![](epoll/img1.png)
 <code>
 if((nfds >= 20) && (isFirst == 1)){
             userpool_send("$");
