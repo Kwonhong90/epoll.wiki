@@ -5,7 +5,7 @@ Github addr : https://github.com/Kwonhong90/epoll/
 기존 셀렉트를 이용했던 파일전송 시스템을 epoll 이라는 새로운 함수를 이용하여 non-blocking 으로 다중 클라이언트의 요청을 처리하는 프로그램을 만들고자 했다.
 
 전체 프로그램의 동작 시나리오
-/Users/minkwonhong/Desktop/스크린샷 2016-12-18 오전 9.39.45.png
+![]( https://github.com/Kwonhong90/epoll/server&client.png)
 
 서버는 클라이언트가 20개가 되기 전까지는 아무일도 하지 않는다.
 클라이언트는 서버가 @를 주기 전 까지는 아무 일도 하지 않고 대기한다.
@@ -13,4 +13,3 @@ Github addr : https://github.com/Kwonhong90/epoll/
 만약 클라이언트가 20개가 다 들어왔다면 서버는 모든 클라이언트에게 @를 브로드캐스트 한다.
 
 '@'를 받은 클라이언트는 각자의 파일을 읽어 서버에 전송하고 서버에서는 이 받은 내용을 클라이언트에 브로드캐스트하는 과정을 '$'문자가 오기 전 까지 지속한다.
-
