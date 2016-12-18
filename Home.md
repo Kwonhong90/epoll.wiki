@@ -6,8 +6,7 @@ Github addr : https://github.com/Kwonhong90/epoll
 
 전체 프로그램의 시나리오
 
-![](/epoll/server&client.png)
-![](https://github.com/Kwonhong90/epoll/server&client.png)
+![](//github.com/Kwonhong90/epoll/server&client.png)
 <code>
 if((nfds >= 20) && (isFirst == 1)){
             userpool_send("$");
