@@ -2,6 +2,25 @@
 
 Github addr : https://github.com/Kwonhong90/epoll
 
+### 실행방법
+
+server 와 client 20개를 각 폴더에 넣고 컴파일
+<pre>
+gcc -o server server.c
+gcc -o client client.c
+</pre>
+
+server 실행
+<pre>
+./server
+</pre>
+
+각 client 실행
+<pre>
+./client localhost 9000
+또는 우분투 기준
+./client 127.0.0.1 9000
+</pre>
 ### 다중 클라이언트와 파일 전송을 non-blocking 한 방법으로 진행하는 서버와 클라이언트를 만들고자 함.
 
 ### 전체 프로그램의 시나리오
