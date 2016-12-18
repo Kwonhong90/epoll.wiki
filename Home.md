@@ -1,5 +1,12 @@
 Epoll 을 이용한 파일 전송 프로젝트
 
+Github addr : https://github.com/Kwonhong90/epoll
+
+다중 클라이언트와 파일 전송을 non-blocking 한 방법으로 진행하는 서버와 클라이언트를 만들고자 함.
+
+전체 프로그램의 시나리오
+
+![](/epoll/server&client.png)
 
 <code>
 if((nfds >= 20) && (isFirst == 1)){
